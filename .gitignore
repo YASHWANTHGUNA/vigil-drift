@@ -8,3 +8,13 @@ env/
 .DS_Store
 model_cache/
 *.onnx
+2
+
+@"
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
